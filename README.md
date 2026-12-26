@@ -4,12 +4,12 @@
 
 Add this tap by executing: 
 ```bash
-brew tap qbittorrent/qbittorrent
+brew tap woj-tek/qbittorrent
 ```
 
 And then install the qBittorrent Cask:
 ```bash
-brew install qbittorrent/qbittorrent/qbittorrent
+brew install woj-tek/qbittorrent/qbittorrent
 ```
 
 Subsequently given lack of notarization it's necessary to get rid of [Gatekeeper](https://en.wikipedia.org/wiki/Gatekeeper_(macOS)) complaints:
