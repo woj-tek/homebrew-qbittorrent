@@ -1,7 +1,7 @@
 cask "qbittorrent" do
     on_ventura :or_newer do
-        version "5.3.1"
-        sha256 "57d86baeeba705e027841996bec7cd172f875619aa699e440cbd4366df2d763b"
+        version "5.3.2"
+        sha256 "35de3041ba6cfb54a23f8c1360cde88e60f16b5aa815f4d9d9a8b80aea140ac0"
 
         livecheck do
             url :url

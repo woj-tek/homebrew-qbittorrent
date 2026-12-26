@@ -9,8 +9,8 @@ cask "qbittorrent@lt12" do
     end
 
     on_ventura :or_newer do
-        version "5.3.1"
-        sha256 "008b20aa05e59dd64dc038cb4931cf63378d90ac446f2a22d34845d3bcb5406e"
+        version "5.3.2"
+        sha256 "8b347988341f2393553fea18eb6eb0583ccab496f679a478914238151ca80b73"
 
         livecheck do
             url :url
