@@ -9,8 +9,8 @@ cask "qbittorrent@lt20" do
     end
 
     on_ventura :or_newer do
-        version "5.2.3"
-        sha256 "4dde4f357cf8d7271f7e25140d2986d076126566edf2d2ad441cdd382b2a333d"
+        version "5.3.0"
+        sha256 "60a4d40568c2adf0542f48e61ecf1e242311b9a6eca6d61c6158acad90d0ffdc"
 
         livecheck do
             url :url
@@ -33,7 +33,7 @@ cask "qbittorrent@lt20" do
     # Renamed for consistency: app name is different in the Finder and in a shell.
     app "qbittorrent.app", target: "qBittorrent.app"
 
-    url "https://github.com/qbittorrent/qBittorrent/releases/download/release-#{version}/qbittorrent-#{version}_lt20.dmg"
+    url "https://github.com/woj-tek/homebrew-qbittorrent/releases/download/#{version}/qbittorrent-#{version}_lt20.dmg"
     name "qBittorrent"
     desc "Edition of qBitorrent based on libtorrent-rasterbar 2.0.x"
     homepage "https://www.qbittorrent.org/"
@@ -43,6 +43,7 @@ cask "qbittorrent@lt20" do
     conflicts_with cask: [
         "c0re100-qbittorrent",
         "qbittorrent",
+        "qbittorrent@lt20",
     ]
 
     zap trash: [

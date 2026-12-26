@@ -1,16 +1,7 @@
 cask "qbittorrent" do
-    on_monterey :or_older do
-        version "5.0.5"
-        sha256 "7285e98b5ef4b9a227247dcd933f1a556bfc1ff10901fc7aedb0c4b7ad082814"
-
-        livecheck do
-            skip "Legacy version"
-        end
-    end
-
     on_ventura :or_newer do
-        version "5.2.3"
-        sha256 "9e37f6c7ff848c7bdd3c10167614c0cb78c00e2ddcc323f1ad3ac6c008a0481f"
+        version "5.3.0"
+        sha256 "3468e5865c26a5ca1f2d96154b06f33ba37c7751036d66ab22245fb72e903859"
 
         livecheck do
             url :url
@@ -33,7 +24,7 @@ cask "qbittorrent" do
     # Renamed for consistency: app name is different in the Finder and in a shell.
     app "qbittorrent.app", target: "qBittorrent.app"
 
-    url "https://github.com/qbittorrent/qBittorrent/releases/download/release-#{version}/qbittorrent-#{version}.dmg"
+    url "https://github.com/woj-tek/homebrew-qbittorrent/releases/download/#{version}/qbittorrent-#{version}.dmg"
     name "qBittorrent"
     desc "Peer to peer Bitorrent client"
     homepage "https://www.qbittorrent.org/"
@@ -43,6 +34,7 @@ cask "qbittorrent" do
     conflicts_with cask: [
         "c0re100-qbittorrent",
         "qbittorrent@lt20",
+        "qbittorrent@lt12",
     ]
 
     zap trash: [
